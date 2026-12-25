@@ -9,7 +9,7 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 261.2)">
 <title>G</title>
 <polygon fill="white" stroke="none" points="-14.4,14.4 -14.4,-261.2 785.38,-261.2 785.38,14.4 -14.4,14.4"/>
-<text xml:space="preserve" text-anchor="middle" x="385.49" y="-230.2" font-family="Arial" font-size="14.00">System context — C4 context</text>
+<text xml:space="preserve" text-anchor="middle" x="385.49" y="-230.2" font-family="Arial" font-size="14.00">System context &#45; C4 context</text>
 <text xml:space="preserve" text-anchor="middle" x="385.49" y="-213.4" font-family="Arial" font-size="14.00">Solid = core relationship; dashed = planned external integration</text>
 <!-- Developer -->
 <g id="node1" class="node">

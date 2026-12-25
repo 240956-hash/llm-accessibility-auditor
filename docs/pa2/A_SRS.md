@@ -197,3 +197,6 @@ Test: T20. State: Specified; not yet implemented.
 
 ## Scope and exclusions
 Must items define the first MVP: uploaded HTML, audit, bounded candidate processing, review, export and isolation. URL fetching, contextual discovery and tool comparison are staged Should items, preserving the full PA1 direction while limiting first-release scope. No automatic deployment or conformance certification. A full live LLM adapter is pending credential setup; the PoC uses clearly marked captured proposals.
+
+
+Delivery horizon clarification: every Must requirement is part of one product MVP, scheduled for the end of S5 (proposed 24 January 2027). The one-week PA2 design/PoC package is an earlier checkpoint, not a different smaller MVP.

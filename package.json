@@ -6,7 +6,8 @@
   "scripts": {
     "test": "node --test tests/*.test.cjs",
     "demo": "node src/demo.cjs",
-    "board": "node src/TaskBoard.cjs"
+    "board": "node src/TaskBoard.cjs",
+    "verify": "node scripts/verify.cjs"
   },
   "dependencies": {
     "playwright": "1.62.1"

@@ -27,7 +27,7 @@
     "backlog": "BL-02",
     "owner": "Zharylkassyn Aldiyar",
     "status": "Planned",
-    "test_status": "Specified; not yet implemented"
+    "test_status": "Executed PoC subcase: rule, target, impact and affected HTML"
   },
   {
     "id": "FR-03",
@@ -237,7 +237,7 @@
     "backlog": "BL-16",
     "owner": "Omar Aktoty",
     "status": "Planned",
-    "test_status": "Specified; not yet implemented"
+    "test_status": "Executed PoC subcase: outbound request blocked; full isolation assessment pending"
   },
   {
     "id": "NFR-02",

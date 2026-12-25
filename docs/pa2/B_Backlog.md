@@ -26,3 +26,6 @@ Must estimate: 76 person-hours. All requirement items: 127 person-hours. Each ro
 | 20 | BL-14 | FR-14 | Could | 6 | Zharylkassyn Aldiyar |
 
 Won't in the first MVP: production auto-deployment and authenticated websites. These excluded capabilities are not part of the 20 specified requirements. Board cards distinguish core PoC evidence from full requirement acceptance; no card is marked Done solely because a partial test passed.
+
+
+MVP acceptance gate: all Must cards accepted by S5, proposed 24 January 2027. The S1 PA2 checkpoint covers the design package and the verification PoC only. See G_Plan.md for capacity and exact milestone distinction.

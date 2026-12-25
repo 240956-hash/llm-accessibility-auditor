@@ -9,7 +9,7 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 327)">
 <title>G</title>
 <polygon fill="white" stroke="none" points="-14.4,14.4 -14.4,-327 823.51,-327 823.51,14.4 -14.4,14.4"/>
-<text xml:space="preserve" text-anchor="middle" x="404.56" y="-296" font-family="Arial" font-size="14.00">Data model — UML class notation</text>
+<text xml:space="preserve" text-anchor="middle" x="404.56" y="-296" font-family="Arial" font-size="14.00">Data model &#45; UML class notation</text>
 <text xml:space="preserve" text-anchor="middle" x="404.56" y="-279.2" font-family="Arial" font-size="14.00">Classes list key fields; edge labels show multiplicity</text>
 <!-- Job -->
 <g id="node1" class="node">

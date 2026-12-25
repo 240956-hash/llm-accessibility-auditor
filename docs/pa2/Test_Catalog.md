@@ -3,7 +3,7 @@
 | Test | Acceptance procedure | Execution state |
 | --- | --- | --- |
 | T01 | Accept one UTF-8 HTML upload up to 1 MiB and return a job ID; reject larger or non-HTML input with a validation error. | Specified; not yet implemented |
-| T02 | For a seeded page, return rule ID, impact, target and affected HTML for every detected node. | Specified; not yet implemented |
+| T02 | For a seeded page, return rule ID, impact, target and affected HTML for every detected node. | Executed PoC subcase: affected HTML |
 | T03 | Accept only schema-valid attribute patches on unique ID targets; reject executable attributes, unknown fields and missing targets. | Executed: schema/selector cases |
 | T04 | Compare findings by rule and target, record resolved/new issues and reject candidates introducing any new scanned violation. | Executed: fix and regression fixtures |
 | T05 | Download original HTML, candidate HTML and a JSON report with the same job ID; original bytes remain unchanged. | Executed: core export/original preservation |
@@ -17,7 +17,7 @@
 | T13 | Deleting a job removes its stored HTML and artifacts and makes its report endpoint return not found. | Specified; not yet implemented |
 | T14 | Show added and removed attributes for each candidate without executing the candidate markup in the report page. | Specified; not yet implemented |
 | T15 | Stop after two candidate attempts per job and report budget exhausted without discarding the original. | Specified; not yet implemented |
-| T16 | Block outbound network in uploaded-fixture mode; tests show no subresource fetch reaches a listening endpoint and no host credentials enter page content. | Specified; not yet implemented |
+| T16 | Block outbound network in uploaded-fixture mode; tests show no subresource fetch reaches a listening endpoint and no host credentials enter page content. | Executed PoC subcase: outbound request blocked; wider isolation pending |
 | T17 | Repository and browser-facing JSON contain no provider key; only the server-side adapter may read credentials from environment. | Specified; not yet implemented |
 | T18 | A scheduled deletion test with an injected clock removes artifacts older than the configured 24-hour retention limit. | Specified; not yet implemented |
 | T19 | The submit-review-download flow works using Tab, Shift+Tab and Enter, with visible focus and accessible control names. | Specified; not yet implemented |

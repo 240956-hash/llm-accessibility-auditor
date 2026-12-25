@@ -3,7 +3,7 @@
 | Requirement | Backlog | Architecture component | Test | Evidence state |
 | --- | --- | --- | --- | --- |
 | FR-01 | BL-01 | ApiService | T01 | Specified; not yet implemented |
-| FR-02 | BL-02 | RuleScanner | T02 | Specified; not yet implemented |
+| FR-02 | BL-02 | RuleScanner | T02 | Executed PoC subcase: affected HTML |
 | FR-03 | BL-03 | PatchCoordinator | T03 | Executed: schema/selector cases |
 | FR-04 | BL-04 | PatchCoordinator | T04 | Executed: fix and regression fixtures |
 | FR-05 | BL-05 | AuditStore | T05 | Executed: core export/original preservation |
@@ -17,7 +17,7 @@
 | FR-13 | BL-13 | AuditStore | T13 | Specified; not yet implemented |
 | FR-14 | BL-14 | UserInterface | T14 | Specified; not yet implemented |
 | FR-15 | BL-15 | PatchCoordinator | T15 | Specified; not yet implemented |
-| NFR-01 | BL-16 | BrowserWorker | T16 | Specified; not yet implemented |
+| NFR-01 | BL-16 | BrowserWorker | T16 | Executed PoC subcase: outbound request blocked; wider isolation pending |
 | NFR-02 | BL-17 | ApiService | T17 | Specified; not yet implemented |
 | NFR-03 | BL-18 | AuditStore | T18 | Specified; not yet implemented |
 | NFR-04 | BL-19 | UserInterface | T19 | Specified; not yet implemented |

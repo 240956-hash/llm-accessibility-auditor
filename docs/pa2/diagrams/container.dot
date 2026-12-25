@@ -1,4 +1,4 @@
-digraph G {node [shape=box style="rounded,filled" fillcolor="#edf4f6" fontname="Arial" fontsize=13]; edge [fontname="Arial" fontsize=11]; graph [fontname="Arial" bgcolor="white" pad=0.2 nodesep=0.5 ranksep=0.7]; label="Container view — C4 container
+digraph G {node [shape=box style="rounded,filled" fillcolor="#edf4f6" fontname="Arial" fontsize=13]; edge [fontname="Arial" fontsize=11]; graph [fontname="Arial" bgcolor="white" pad=0.2 nodesep=0.5 ranksep=0.7]; label="Container view - C4 container
 Dashed = proposed; blue = executable PoC boundary"; labelloc=t; rankdir=LR; UserInterface [label="UserInterface
 Browser client" style=dashed]; ApiService [label="ApiService
 Node.js service" style=dashed]; BrowserWorker [label="BrowserWorker

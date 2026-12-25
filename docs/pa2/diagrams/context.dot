@@ -1,4 +1,4 @@
-digraph G {node [shape=box style="rounded,filled" fillcolor="#edf4f6" fontname="Arial" fontsize=13]; edge [fontname="Arial" fontsize=11]; graph [fontname="Arial" bgcolor="white" pad=0.2 nodesep=0.5 ranksep=0.7]; label="System context — C4 context
+digraph G {node [shape=box style="rounded,filled" fillcolor="#edf4f6" fontname="Arial" fontsize=13]; edge [fontname="Arial" fontsize=11]; graph [fontname="Arial" bgcolor="white" pad=0.2 nodesep=0.5 ranksep=0.7]; label="System context - C4 context
 Solid = core relationship; dashed = planned external integration"; labelloc=t; rankdir=LR; Developer [label="Developer / QA reviewer
 Person"]; Operator [label="Operator
 Person"]; Auditor [label="Accessibility Auditor

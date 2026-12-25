@@ -9,8 +9,8 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 230.53)">
 <title>G</title>
 <polygon fill="white" stroke="none" points="-14.4,14.4 -14.4,-230.53 1171.61,-230.53 1171.61,14.4 -14.4,14.4"/>
-<text xml:space="preserve" text-anchor="middle" x="578.61" y="-199.53" font-family="Arial" font-size="14.00">LLM&#45;Assisted Web Accessibility Auditor — one&#45;page system sketch</text>
-<text xml:space="preserve" text-anchor="middle" x="578.61" y="-182.73" font-family="Arial" font-size="14.00">Omar Aktoty; Zharylkassyn Aldiyar; Tagishev Aldiyar — 21 December 2026</text>
+<text xml:space="preserve" text-anchor="middle" x="578.61" y="-199.53" font-family="Arial" font-size="14.00">LLM&#45;Assisted Web Accessibility Auditor &#45; one&#45;page system sketch</text>
+<text xml:space="preserve" text-anchor="middle" x="578.61" y="-182.73" font-family="Arial" font-size="14.00">Omar Aktoty; Zharylkassyn Aldiyar; Tagishev Aldiyar &#45; 21 December 2026</text>
 <text xml:space="preserve" text-anchor="middle" x="578.61" y="-165.93" font-family="Arial" font-size="14.00">Legend: boxes = clients, services or stores; arrow labels = exchanged data</text>
 <!-- UserInterface -->
 <g id="node1" class="node">

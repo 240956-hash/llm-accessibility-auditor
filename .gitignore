@@ -4,3 +4,7 @@ node_modules/
 *.aux
 *.out
 *.synctex.gz
+
+# Superseded presentation variants (canonical files remain tracked)
+docs/pa2/PA2_Design_Review_SE-2402_Revised.pptx
+docs/pa2/PA2_Design_Review_SE-2402_Final.pptx

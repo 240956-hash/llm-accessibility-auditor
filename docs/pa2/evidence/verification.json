@@ -1,0 +1,28 @@
+{
+  "verifiedAt": "2026-12-25T07:25:08.760Z",
+  "requiredFiles": 23,
+  "missingFiles": [],
+  "requirements": 20,
+  "backlogCards": 20,
+  "testsPassed": 12,
+  "testsFailed": 0,
+  "demoStatus": "structurally_valid_requires_review",
+  "components": [
+    "BrowserWorker",
+    "RuleScanner",
+    "PatchCoordinator",
+    "ModelAdapter",
+    "AuditStore"
+  ],
+  "gitCommitDays": [
+    "2026-12-25"
+  ],
+  "sevenDayHistoryPresent": false,
+  "notVerified": [
+    "remote repository publication",
+    "supervisor national-requirements check",
+    "signatures and official declaration",
+    "official slide template",
+    "personal availability and official milestone dates"
+  ]
+}

@@ -9,7 +9,7 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 209.27)">
 <title>G</title>
 <polygon fill="white" stroke="none" points="-14.4,14.4 -14.4,-209.27 1318.15,-209.27 1318.15,14.4 -14.4,14.4"/>
-<text xml:space="preserve" text-anchor="middle" x="651.87" y="-178.27" font-family="Arial" font-size="14.00">Container view — C4 container</text>
+<text xml:space="preserve" text-anchor="middle" x="651.87" y="-178.27" font-family="Arial" font-size="14.00">Container view &#45; C4 container</text>
 <text xml:space="preserve" text-anchor="middle" x="651.87" y="-161.47" font-family="Arial" font-size="14.00">Dashed = proposed; blue = executable PoC boundary</text>
 <!-- UserInterface -->
 <g id="node1" class="node">
