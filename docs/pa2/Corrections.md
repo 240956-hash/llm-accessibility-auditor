@@ -8,8 +8,13 @@
 5. Component names: BrowserWorker, RuleScanner, PatchCoordinator, ModelAdapter and AuditStore now have identically named source modules and classes. Diagrams and documentation use those exact spellings.
 6. Typography: blue/teal authored text is black; long dashes are replaced with ASCII hyphens in the revised human-facing material. The presentation uses visual diagrams, comparisons, a capacity exhibit and actual PoC before/after cases.
 
-## Formal gaps that remain
-The local Git log is real and has not been backdated. Seven-day attendance cannot be fabricated. No remote account or repository was designated. The supervisor check and signatures require actual people. The provided PDF has no Section 10 form and no course slide template; the unsigned aid and neutral slides are explicitly not claimed as the official forms. These pending items are visible in Submission_Checklist.md and the verification manifest.
+## Second revision, 25 December 2026
+1. Requirements: every sentence now names what the system does; states match the traceability table.
+2. Risks: the hourly rate has a source and a calculation; each of the three response plans has its own fallback.
+3. Plan: load per member is shown and stays within 13 h per sprint.
+4. ADRs: options are compared by requirement; limitations are listed.
+5. Diagrams: the sequence diagram includes BrowserWorker and all return steps; Lighthouse appears in the context, container and component views.
+6. Standards: concerns are listed per view; national documents are prepared for the supervisor check.
+7. Repository link and shared task board added to the report and slides.
 
-## How to check
-Open Artifact_Index.html; run npm ci, npx playwright install chromium, and npm run verify. Inspect evidence/verification.json and evidence/test-output-current.txt. For live review, run npm run board and open http://127.0.0.1:8765. The board's documentation links and the artifact index must both resolve locally.
+Open items are in Submission_Checklist.md.

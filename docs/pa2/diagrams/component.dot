@@ -1,8 +1,8 @@
-digraph G {node [shape=box style="rounded,filled" fillcolor="#edf4f6" fontname="Arial" fontsize=13]; edge [fontname="Arial" fontsize=11]; graph [fontname="Arial" bgcolor="white" pad=0.2 nodesep=0.5 ranksep=0.7]; label="BrowserWorker detail - C4 component
+digraph G {node [shape=box style="rounded,filled" fillcolor="#edf4f6" fontname="Arial" fontsize=13]; edge [fontname="Arial" fontsize=11]; graph [fontname="Arial" bgcolor="white" pad=0.2 nodesep=0.5 ranksep=0.7]; label="BrowserWorker container - C4 component
 Solid = implemented experiment; dashed = future component"; labelloc=t; rankdir=LR; ModelAdapter [label="ModelAdapter
 ModelAdapter.cjs"]; PatchCoordinator [label="PatchCoordinator
 PatchCoordinator.cjs"]; RuleScanner [label="RuleScanner
-RuleScanner.cjs"]; Chrome [label="Chrome
-Isolated browser context"]; AuditStore [label="AuditStore
+RuleScanner.cjs"]; BrowserWorker [label="BrowserWorker
+BrowserWorker.cjs; isolated Chrome context"]; AuditStore [label="AuditStore
 AuditStore.cjs; JSON artifacts"]; Lighthouse [label="Lighthouse
-Future audit integration" style=dashed]; ModelAdapter -> PatchCoordinator [label="captured patch array"]; PatchCoordinator -> Chrome [label="HTML; constrained DOM edit"]; PatchCoordinator -> RuleScanner [label="before / after page state"]; RuleScanner -> Chrome [label="axe-core four-rule scan"]; Chrome -> RuleScanner [label="finding nodes"]; RuleScanner -> PatchCoordinator [label="rule / impact / target"]; PatchCoordinator -> AuditStore [label="decision; original; candidate"]; Lighthouse -> PatchCoordinator [label="complementary report" style=dashed];}
+Future audit integration" style=dashed]; subgraph cluster_bw {label="Container: BrowserWorker"; labeljust=l; style=dashed; PatchCoordinator; RuleScanner; BrowserWorker;} ModelAdapter -> PatchCoordinator [label="captured patch array"]; PatchCoordinator -> BrowserWorker [label="HTML; constrained DOM edit"]; PatchCoordinator -> RuleScanner [label="before / after page state"]; RuleScanner -> BrowserWorker [label="axe-core four-rule scan"]; BrowserWorker -> RuleScanner [label="finding nodes"]; RuleScanner -> PatchCoordinator [label="rule / impact / target"]; PatchCoordinator -> AuditStore [label="decision; original; candidate"]; RuleScanner -> Lighthouse [label="page to audit" style=dashed]; Lighthouse -> RuleScanner [label="separate report" style=dashed];}

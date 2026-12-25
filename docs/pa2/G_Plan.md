@@ -23,8 +23,22 @@ Team planning capacity: 3 x 13 = 39 person-hours/week. Must requirements: 76 hou
 
 S1 is a proposed 39-hour allocation for this package; it is not a time log. S2-S8 total 147 hours including 20 hours of evaluation/rehearsal work, against 273 hours capacity. No requirement is counted twice. Confirm actual calendars and move milestones rather than silently overloading a member. Scope reduction: uploaded HTML and constrained fixes first; URL/context/Lighthouse extras follow the stable verification core. If real capacity is lower, defer Should/Could items.
 
+## Load per member
+No member is planned above 13 hours in any sprint. BL-06, BL-12, BL-17 and BL-20 were reassigned on 25 December 2026, because Tagishev Aldiyar had 16 h in S3 and 15 h in S7.
+
+| Sprint | Omar Aktoty | Zharylkassyn Aldiyar | Tagishev Aldiyar | Total h |
+| --- | --- | --- | --- | --- |
+| S2 | BL-01: 6 | BL-02: 8 | BL-20: 4 | 18 |
+| S3 | BL-04: 8 | BL-06: 6 | BL-03: 10 | 24 |
+| S4 | BL-13: 4 | BL-05, BL-11: 10 | BL-15: 4 | 18 |
+| S5 | BL-16, BL-19: 12 | 0 (review and integration) | BL-17: 4 | 16 |
+| S6 | BL-07: 8 | BL-08: 10 | BL-18: 4 | 22 |
+| S7 | BL-10: 8 | BL-12: 5 | BL-09: 10 | 23 |
+| S8 | reserve: 8 | BL-14: 6; reserve: 4 | reserve: 8 | 26 |
+| Total | 54 | 49 | 44 | 147 |
+
 ## Seven-day checkpoint requirement
-The specification calls for commits on seven separate days. This package was created on 21 December 2026; no historical commits or individual work evidence have been invented. Future recommended checkpoints are 21-27 December (A draft; A/B; C/ADR1; D/ADRs; F; F/G/H; I/report/slides). A single completed package cannot substitute for the required seven-day process evidence.
+The specification calls for commits on seven separate days. The package was drafted on 21 December 2026, but the repository has commits only from 25 December 2026. Commits have not been backdated. A single completed package cannot substitute for the required seven-day process evidence.
 
 
 ## Explicit completion gates

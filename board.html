@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>SE-2402 PA2 task board</title><style>body{font:16px system-ui;margin:30px;background:#f5f8fa;color:#000000}header{max-width:1100px}h1{font-size:28px}.board{display:grid;grid-template-columns:repeat(3,minmax(230px,1fr));gap:18px}section{background:#e4edf1;padding:16px;border-radius:8px}article{background:white;padding:16px;margin:12px 0;border:1px solid #b5c8d0}h3{font-size:17px}small{display:block;margin:8px 0}select,button{font:inherit;padding:6px}a{color:#000000}@media(max-width:800px){.board{grid-template-columns:1fr}}</style><header><h1>SE-2402 PA2 product backlog</h1><p>Every requirement has one card, priority, hours, owner and test link. Full requirement acceptance remains planned; core PoC evidence is shown separately. Status changes persist in this browser only.</p><p id="totals"></p><button id="reset">Reset local statuses</button><p><a href="docs/pa2/A_SRS.md">SRS</a> · <a href="docs/pa2/H_Traceability.md">Traceability</a></p></header><main class="board" id="board"></main><script>const items=[
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>SE-2402 PA2 task board</title><style>body{font:16px system-ui;margin:30px;background:#f5f8fa;color:#000000}header{max-width:1100px}h1{font-size:28px}.board{display:grid;grid-template-columns:repeat(3,minmax(230px,1fr));gap:18px}section{background:#e4edf1;padding:16px;border-radius:8px}article{background:white;padding:16px;margin:12px 0;border:1px solid #b5c8d0}h3{font-size:17px}small{display:block;margin:8px 0}select,button{font:inherit;padding:6px}a{color:#000000}@media(max-width:800px){.board{grid-template-columns:1fr}}</style><header><h1>SE-2402 PA2 product backlog</h1><p>Every requirement has one card, priority, hours, owner and test link. Full requirement acceptance remains planned; core PoC evidence is shown separately. Status changes here persist in this browser only; the shared team board is <a href="https://github.com/240956-hash/llm-accessibility-auditor/issues">GitHub Issues</a>.</p><p id="totals"></p><button id="reset">Reset local statuses</button><p><a href="docs/pa2/A_SRS.md">SRS</a> · <a href="docs/pa2/H_Traceability.md">Traceability</a></p></header><main class="board" id="board"></main><script>const items=[
   {
     "id": "FR-01",
     "type": "Functional",
@@ -27,7 +27,7 @@
     "backlog": "BL-02",
     "owner": "Zharylkassyn Aldiyar",
     "status": "Planned",
-    "test_status": "Executed PoC subcase: rule, target, impact and affected HTML"
+    "test_status": "Executed PoC subcase: rule and affected HTML"
   },
   {
     "id": "FR-03",
@@ -85,7 +85,7 @@
     "acceptance": "A structurally valid candidate remains pending semantic review until the reviewer records a decision; scanner success alone never sets semantic approval.",
     "test": "T06",
     "backlog": "BL-06",
-    "owner": "Tagishev Aldiyar",
+    "owner": "Zharylkassyn Aldiyar",
     "status": "Planned",
     "test_status": "Executed: semantic-review invariant"
   },
@@ -175,7 +175,7 @@
     "acceptance": "Record automated elapsed time, reviewer active time and model token counts as separate fields; missing usage is null with a reason.",
     "test": "T12",
     "backlog": "BL-12",
-    "owner": "Tagishev Aldiyar",
+    "owner": "Zharylkassyn Aldiyar",
     "status": "Planned",
     "test_status": "Specified; not yet implemented"
   },
@@ -237,7 +237,7 @@
     "backlog": "BL-16",
     "owner": "Omar Aktoty",
     "status": "Planned",
-    "test_status": "Executed PoC subcase: outbound request blocked; full isolation assessment pending"
+    "test_status": "Executed PoC subcase: outbound request blocked; wider isolation pending"
   },
   {
     "id": "NFR-02",
@@ -250,7 +250,7 @@
     "acceptance": "Repository and browser-facing JSON contain no provider key; only the server-side adapter may read credentials from environment.",
     "test": "T17",
     "backlog": "BL-17",
-    "owner": "Zharylkassyn Aldiyar",
+    "owner": "Tagishev Aldiyar",
     "status": "Planned",
     "test_status": "Specified; not yet implemented"
   },
@@ -295,7 +295,7 @@
     "acceptance": "Every report records input digest, browser/scanner versions, viewport, rules, timestamp and adapter mode; missing required fields fail validation.",
     "test": "T20",
     "backlog": "BL-20",
-    "owner": "Zharylkassyn Aldiyar",
+    "owner": "Tagishev Aldiyar",
     "status": "Planned",
     "test_status": "Specified; not yet implemented"
   }

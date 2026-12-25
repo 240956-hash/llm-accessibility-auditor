@@ -1,11 +1,24 @@
 {
-  "verifiedAt": "2026-12-25T07:25:08.760Z",
+  "verifiedAt": "2026-12-25T10:48:08.904Z",
   "requiredFiles": 23,
   "missingFiles": [],
   "requirements": 20,
   "backlogCards": 20,
   "testsPassed": 12,
   "testsFailed": 0,
+  "environment": {
+    "node": "v26.8.2",
+    "platform": "darwin",
+    "browser": "159.0.8154.113",
+    "axe": "4.10.3",
+    "viewport": "1280x720",
+    "rules": [
+      "button-name",
+      "image-alt",
+      "label",
+      "link-name"
+    ]
+  },
   "demoStatus": "structurally_valid_requires_review",
   "components": [
     "BrowserWorker",
@@ -19,7 +32,6 @@
   ],
   "sevenDayHistoryPresent": false,
   "notVerified": [
-    "remote repository publication",
     "supervisor national-requirements check",
     "signatures and official declaration",
     "official slide template",

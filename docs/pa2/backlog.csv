@@ -4,18 +4,18 @@ BL-02,FR-02,Audit rendered page,Must,8,Zharylkassyn Aldiyar,RuleScanner,T02,Plan
 BL-03,FR-03,Generate constrained candidate,Must,10,Tagishev Aldiyar,PatchCoordinator,T03,Planned
 BL-04,FR-04,Re-scan candidate,Must,8,Omar Aktoty,PatchCoordinator,T04,Planned
 BL-05,FR-05,Export original and candidate,Must,5,Zharylkassyn Aldiyar,AuditStore,T05,Planned
-BL-06,FR-06,Review semantic uncertainty,Must,6,Tagishev Aldiyar,PatchCoordinator,T06,Planned
+BL-06,FR-06,Review semantic uncertainty,Must,6,Zharylkassyn Aldiyar,PatchCoordinator,T06,Planned
 BL-07,FR-07,Read explanations,Should,8,Omar Aktoty,UserInterface,T07,Planned
 BL-08,FR-08,Submit public URL,Should,10,Zharylkassyn Aldiyar,ApiService,T08,Planned
 BL-09,FR-09,Inspect contextual findings,Should,10,Tagishev Aldiyar,ModelAdapter,T09,Planned
 BL-10,FR-10,Compare tool reports,Should,8,Omar Aktoty,RuleScanner,T10,Planned
 BL-11,FR-11,Accept or reject candidate,Must,5,Zharylkassyn Aldiyar,UserInterface,T11,Planned
-BL-12,FR-12,Measure effort and usage,Should,5,Tagishev Aldiyar,AuditStore,T12,Planned
+BL-12,FR-12,Measure effort and usage,Should,5,Zharylkassyn Aldiyar,AuditStore,T12,Planned
 BL-13,FR-13,Delete job data,Must,4,Omar Aktoty,AuditStore,T13,Planned
 BL-14,FR-14,Inspect readable code diff,Could,6,Zharylkassyn Aldiyar,UserInterface,T14,Planned
 BL-15,FR-15,Enforce repair budget,Must,4,Tagishev Aldiyar,PatchCoordinator,T15,Planned
 BL-16,NFR-01,Isolate untrusted content,Must,7,Omar Aktoty,BrowserWorker,T16,Planned
-BL-17,NFR-02,Keep credentials private,Must,4,Zharylkassyn Aldiyar,ApiService,T17,Planned
+BL-17,NFR-02,Keep credentials private,Must,4,Tagishev Aldiyar,ApiService,T17,Planned
 BL-18,NFR-03,Bound data retention,Should,4,Tagishev Aldiyar,AuditStore,T18,Planned
 BL-19,NFR-04,Support keyboard use,Must,5,Omar Aktoty,UserInterface,T19,Planned
-BL-20,NFR-05,Reproduce every audit,Must,4,Zharylkassyn Aldiyar,AuditStore,T20,Planned
+BL-20,NFR-05,Reproduce every audit,Must,4,Tagishev Aldiyar,AuditStore,T20,Planned

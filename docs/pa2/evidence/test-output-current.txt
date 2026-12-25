@@ -1,15 +1,15 @@
-✔ T16 BrowserWorker blocks a real outbound fixture request (1257.906083ms)
-✔ T02 RuleScanner provides actual affected HTML (494.11075ms)
-✔ T05 AuditStore writes a parseable report with unchanged original (1.059917ms)
-✔ T03 schema rejects executable attribute (0.369084ms)
-✔ T03 schema rejects extra fields (0.063209ms)
-✔ T03 schema rejects missing patches (0.044167ms)
-✔ T03 schema rejects markup payload (0.073166ms)
-✔ T04 removes the seeded button-name violation and keeps semantic review open (870.667208ms)
-✔ T04 rejects a newly introduced image-alt violation (431.922208ms)
-✔ T03 rejects nonexistent target (494.596209ms)
-✔ T05 preserves original and exports a changed candidate (400.488458ms)
-✔ T06 a plausible but unhelpful alternative text cannot receive semantic approval (380.068334ms)
+✔ T16 BrowserWorker blocks a real outbound fixture request (1134.725125ms)
+✔ T02 RuleScanner provides actual affected HTML (519.093666ms)
+✔ T05 AuditStore writes a parseable report with unchanged original (1.048167ms)
+✔ T03 schema rejects executable attribute (0.417666ms)
+✔ T03 schema rejects extra fields (0.068709ms)
+✔ T03 schema rejects missing patches (0.336667ms)
+✔ T03 schema rejects markup payload (0.086458ms)
+✔ T04 removes the seeded button-name violation and keeps semantic review open (717.105542ms)
+✔ T04 rejects a newly introduced image-alt violation (454.616625ms)
+✔ T03 rejects nonexistent target (535.631625ms)
+✔ T05 preserves original and exports a changed candidate (406.49575ms)
+✔ T06 a plausible but unhelpful alternative text cannot receive semantic approval (409.971667ms)
 ℹ tests 12
 ℹ suites 0
 ℹ pass 12
@@ -17,4 +17,4 @@
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 2610.865625
+ℹ duration_ms 2566.933542

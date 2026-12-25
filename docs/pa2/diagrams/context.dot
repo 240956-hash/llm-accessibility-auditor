@@ -4,4 +4,5 @@ Person"]; Operator [label="Operator
 Person"]; Auditor [label="Accessibility Auditor
 Software system"]; Website [label="External website
 External system" style=dashed]; LLMService [label="LLMService
-External system" style=dashed]; Developer -> Auditor [label="HTML / URL; review decisions"]; Auditor -> Developer [label="findings; candidate; report"]; Operator -> Auditor [label="limits; deletion settings"]; Website -> Auditor [label="authorised page resources" style=dashed]; Auditor -> LLMService [label="minimal context" style=dashed]; LLMService -> Auditor [label="candidate patches; usage" style=dashed];}
+External system" style=dashed]; Lighthouse [label="Lighthouse
+External tool" style=dashed]; Developer -> Auditor [label="HTML / URL; review decisions"]; Auditor -> Developer [label="findings; candidate; report"]; Operator -> Auditor [label="limits; deletion settings"]; Website -> Auditor [label="authorised page resources" style=dashed]; Auditor -> LLMService [label="minimal context" style=dashed]; LLMService -> Auditor [label="candidate patches; usage" style=dashed]; Auditor -> Lighthouse [label="page to audit" style=dashed]; Lighthouse -> Auditor [label="audit report" style=dashed];}

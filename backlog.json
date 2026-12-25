@@ -27,7 +27,7 @@
     "backlog": "BL-02",
     "owner": "Zharylkassyn Aldiyar",
     "status": "Planned",
-    "test_status": "Executed PoC subcase: rule, target, impact and affected HTML"
+    "test_status": "Executed PoC subcase: rule and affected HTML"
   },
   {
     "id": "FR-03",
@@ -85,7 +85,7 @@
     "acceptance": "A structurally valid candidate remains pending semantic review until the reviewer records a decision; scanner success alone never sets semantic approval.",
     "test": "T06",
     "backlog": "BL-06",
-    "owner": "Tagishev Aldiyar",
+    "owner": "Zharylkassyn Aldiyar",
     "status": "Planned",
     "test_status": "Executed: semantic-review invariant"
   },
@@ -175,7 +175,7 @@
     "acceptance": "Record automated elapsed time, reviewer active time and model token counts as separate fields; missing usage is null with a reason.",
     "test": "T12",
     "backlog": "BL-12",
-    "owner": "Tagishev Aldiyar",
+    "owner": "Zharylkassyn Aldiyar",
     "status": "Planned",
     "test_status": "Specified; not yet implemented"
   },
@@ -237,7 +237,7 @@
     "backlog": "BL-16",
     "owner": "Omar Aktoty",
     "status": "Planned",
-    "test_status": "Executed PoC subcase: outbound request blocked; full isolation assessment pending"
+    "test_status": "Executed PoC subcase: outbound request blocked; wider isolation pending"
   },
   {
     "id": "NFR-02",
@@ -250,7 +250,7 @@
     "acceptance": "Repository and browser-facing JSON contain no provider key; only the server-side adapter may read credentials from environment.",
     "test": "T17",
     "backlog": "BL-17",
-    "owner": "Zharylkassyn Aldiyar",
+    "owner": "Tagishev Aldiyar",
     "status": "Planned",
     "test_status": "Specified; not yet implemented"
   },
@@ -295,7 +295,7 @@
     "acceptance": "Every report records input digest, browser/scanner versions, viewport, rules, timestamp and adapter mode; missing required fields fail validation.",
     "test": "T20",
     "backlog": "BL-20",
-    "owner": "Zharylkassyn Aldiyar",
+    "owner": "Tagishev Aldiyar",
     "status": "Planned",
     "test_status": "Specified; not yet implemented"
   }

@@ -3,7 +3,7 @@
 | Test | Acceptance procedure | Execution state |
 | --- | --- | --- |
 | T01 | Accept one UTF-8 HTML upload up to 1 MiB and return a job ID; reject larger or non-HTML input with a validation error. | Specified; not yet implemented |
-| T02 | For a seeded page, return rule ID, impact, target and affected HTML for every detected node. | Executed PoC subcase: affected HTML |
+| T02 | For a seeded page, return rule ID, impact, target and affected HTML for every detected node. | Executed PoC subcase: rule and affected HTML |
 | T03 | Accept only schema-valid attribute patches on unique ID targets; reject executable attributes, unknown fields and missing targets. | Executed: schema/selector cases |
 | T04 | Compare findings by rule and target, record resolved/new issues and reject candidates introducing any new scanned violation. | Executed: fix and regression fixtures |
 | T05 | Download original HTML, candidate HTML and a JSON report with the same job ID; original bytes remain unchanged. | Executed: core export/original preservation |

@@ -3,7 +3,7 @@
 | Requirement | Backlog | Architecture component | Test | Evidence state |
 | --- | --- | --- | --- | --- |
 | FR-01 | BL-01 | ApiService | T01 | Specified; not yet implemented |
-| FR-02 | BL-02 | RuleScanner | T02 | Executed PoC subcase: affected HTML |
+| FR-02 | BL-02 | RuleScanner | T02 | Executed PoC subcase: rule and affected HTML |
 | FR-03 | BL-03 | PatchCoordinator | T03 | Executed: schema/selector cases |
 | FR-04 | BL-04 | PatchCoordinator | T04 | Executed: fix and regression fixtures |
 | FR-05 | BL-05 | AuditStore | T05 | Executed: core export/original preservation |

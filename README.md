@@ -17,13 +17,13 @@ npm test
 npm run demo
 ```
 
-On macOS, installed Google Chrome is used automatically when present. Else the installed Playwright Chromium is used. For another browser executable, set `BROWSER_EXECUTABLE` to its absolute path. On this Codex machine, the already-bundled Playwright runtime can be reused through `RUNTIME_NODE_MODULES`; the recorded run did not install packages into the managed runtime. No model key is required or used for these captured-proposal tests. Before adding real provider calls, configure credentials separately and retain a clearly marked adapter mode.
+On macOS, installed Google Chrome is used automatically when present. Else the installed Playwright Chromium is used. For another browser executable, set `BROWSER_EXECUTABLE` to its absolute path. No model key is required or used for these captured-proposal tests. Before adding real provider calls, configure credentials separately and retain a clearly marked adapter mode.
 
 `npm run demo` writes `docs/pa2/evidence/demo-result.json`. It preserves original HTML and writes the actual candidate, original/remaining findings, resolution list and environment. `npm test` prints twelve cases; saved output is in `docs/pa2/evidence/test-output-current.txt`.
 
 ## Open the product backlog
 
-Open `board.html` in a browser. It works without a server and contains every requirement card. Dragging is not required: select the card's status. Changes persist locally in that browser. The reset button restores the initial planned states.
+The shared board is https://github.com/240956-hash/llm-accessibility-auditor/issues. For an offline view, open `board.html` in a browser. It works without a server and contains every requirement card. Dragging is not required: select the card's status. Changes persist locally in that browser. The reset button restores the initial planned states.
 
 Alternatively:
 
@@ -48,7 +48,7 @@ Then visit `http://127.0.0.1:8765`. This is the course task board, not the propo
 
 The first-MVP scope is uploaded HTML; public URLs, contextual discovery and Lighthouse comparison are staged later. No unsupported accessibility-accuracy or productivity percentages are presented as product results.
 
-The sprint dates, roles, workload estimates, 13 h/student/week ceiling and internal risk valuation are explicitly provisional. Confirm actual calendars and institutional dates. The national-requirements check with Talapiden Kulash is pending; no approval is invented. The provided five-page specification references an absent Section 10 declaration and an unavailable slide template. The deck is a neutral local layout, pending the course template.
+The sprint dates, roles, workload estimates, 13 h/student/week ceiling and risk probabilities are explicitly provisional. Confirm actual calendars and institutional dates. The national-requirements check with Talapiden Kulash is pending; the documents to discuss are listed in `docs/pa2/I_Standards_AI.md`. The provided five-page specification references an absent Section 10 declaration and an unavailable slide template. The deck is a neutral local layout, pending the course template.
 
 The local Git repository and commit reflect actual preparation. No backdated seven-day history, signatures, individual work claims or LMS submission have been manufactured. See `docs/pa2/Submission_Checklist.md` before submitting.
 
@@ -67,9 +67,8 @@ npm run verify
 
 The verifier checks required files, 20 requirements, 20 matching task-board cards, named executable components, all twelve browser/store tests and the actual demo. It writes docs/pa2/evidence/verification.json and test-output-current.txt. Open Artifact_Index.html to inspect source, board, documents and evidence directly. Open docs/pa2/Corrections.md for the review fixes and exact remaining formal gaps. Both report and slides now distinguish the PA2 design checkpoint from the S5 product MVP deadline.
 
-
 ## Public repository
 
 https://github.com/240956-hash/llm-accessibility-auditor
 
-The public repository was published after the local report was prepared. Statements in the PDF about the remote URL being pending describe its earlier preparation state; this README supplies the current link. Seven-day history, supervisor review and signed official forms remain separate requirements.
+Shared task board: https://github.com/240956-hash/llm-accessibility-auditor/issues
