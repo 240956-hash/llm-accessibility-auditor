@@ -1,0 +1,10 @@
+digraph G {node [shape=box style="rounded,filled" fillcolor="#edf4f6" fontname="Arial" fontsize=13]; edge [fontname="Arial" fontsize=11]; graph [fontname="Arial" bgcolor="white" pad=0.2 nodesep=0.5 ranksep=0.7]; label="Container view — C4 container
+Dashed = proposed; blue = executable PoC boundary"; labelloc=t; rankdir=LR; UserInterface [label="UserInterface
+Browser client" style=dashed]; ApiService [label="ApiService
+Node.js service" style=dashed]; BrowserWorker [label="BrowserWorker
+Playwright + Chrome
+RuleScanner / PatchCoordinator" fillcolor="#cce7eb"]; ModelAdapter [label="ModelAdapter
+Captured adapter in PoC"]; AuditStore [label="AuditStore
+JSON artifacts in PoC
+Planned persistence"]; LLMService [label="LLMService
+Planned API" style=dashed]; UserInterface -> ApiService [label="HTML / URL; decisions" style=dashed]; ApiService -> UserInterface [label="status; report; export" style=dashed]; ApiService -> BrowserWorker [label="isolated job" style=dashed]; BrowserWorker -> ModelAdapter [label="context / captured request"]; ModelAdapter -> BrowserWorker [label="candidate patches"]; ModelAdapter -> LLMService [label="redacted context / response" style=dashed]; BrowserWorker -> AuditStore [label="scan results; candidate HTML"]; ApiService -> AuditStore [label="job metadata; deletion" style=dashed];}

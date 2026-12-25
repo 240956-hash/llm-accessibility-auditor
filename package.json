@@ -1,0 +1,14 @@
+{
+  "name": "se2402-accessibility-pa2",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PA2 isolated browser patch-verification experiment",
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "demo": "node src/demo.cjs",
+    "board": "node src/TaskBoard.cjs"
+  },
+  "dependencies": {
+    "playwright": "1.62.1"
+  }
+}

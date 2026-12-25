@@ -1,0 +1,149 @@
+% ============================================================
+%  Capstone Project (CP 2026) - IEEE-style report template
+%  School of Software Engineering, Astana IT University
+%
+%  How to use this file in Overleaf
+%   1. New Project > Upload Project (or Blank Project, then paste
+%      this file as main.tex).
+%   2. Compiler: pdfLaTeX (Menu > Settings > Compiler).
+%   3. Replace all gray text with your own text.
+%
+%  This file uses the IEEEtran class, which Overleaf already has.
+%  It is a course template, not the official IEEE template.
+% ============================================================
+\documentclass[conference,a4paper]{IEEEtran}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{url}
+\usepackage{cite}
+
+% Guidance text is printed in gray italics. Delete each \guide{...}
+% and write your own text in its place.
+\newcommand{\guide}[1]{{\color{gray}\itshape #1}}
+
+% A dashed-looking placeholder box for a figure. Replace it with
+% \includegraphics[width=\columnwidth]{your-file.png}
+\newcommand{\figureplaceholder}[1]{%
+  \fbox{\parbox[c][3.2cm][c]{0.94\columnwidth}{\centering\guide{#1}}}}
+
+
+\begin{document}
+\title{LLM-Assisted Web Accessibility Auditor with Automated Fix Suggestions: Comparison with axe-core and Lighthouse}
+\author{\IEEEauthorblockN{Omar Aktoty, Zharylkassyn Aldiyar, and Tagishev Aldiyar}
+\IEEEauthorblockA{School of Software Engineering, Astana IT University\\Astana, Kazakhstan\\SE-2402; Supervisor: Talapiden Kulash\\241632@astanait.edu.kz, 240956@astanait.edu.kz, 240757@astanait.edu.kz\\Local Git repository: \path{PA2_SE-2402/}; remote URL pending\\Practical Assignment 2; revised 25 December 2026}}
+\maketitle
+\begin{abstract}
+This assignment develops the proposed accessibility auditor into a requirements, architecture and project-planning package. The project addresses limited semantic coverage in automated checks, the expertise needed to interpret findings, manual review effort and unreliable model suggestions. We specify fifteen functional and five non-functional requirements, link each to a prioritized backlog item and test, and describe the system through five architecture views and three decision records. A narrow proof of concept evaluates the riskiest technical boundary: constrained candidate changes followed by an independent browser re-scan. Nine automated tests pass on captured proposals, including rejection of a newly introduced violation and preservation of semantic review status. This is evidence for the verification mechanism rather than for live model quality or complete product implementation. The staged MVP starts with uploaded HTML and bounded patch verification. Risk exposure, capacity and sprint estimates are explicit planning assumptions. Personal availability, institutional milestones, supervisor review of national requirements and the remote repository link remain subject to confirmation. No project-wide accessibility improvement or cost saving is claimed.
+\end{abstract}
+\begin{IEEEkeywords}Accessibility auditing, architecture description, requirements engineering, software testing, web accessibility.\end{IEEEkeywords}
+\section{Introduction}
+Developers need accessibility findings that are understandable and safe to act on. Structural validity does not establish that alternative text, link wording or labels convey the intended meaning. Manual contextual review takes specialist time, while model-generated fixes can introduce errors. We retain these four problems from PA1 and develop an auditable implementation plan.
+\subsection{Problem Statement}
+The users are developers, quality-assurance reviewers and operators. Website owners and people using accessible interfaces are stakeholders. The proposed service combines deterministic findings with contextual explanations and reviewable patches, preserving uncertainty where automated checks cannot establish meaning.
+\subsection{Objectives and Scope}
+The objectives are contextual analysis, understandable repair guidance, less repetitive review, and independently checked candidate changes. The first MVP is upload-only: audit a reproducible HTML fixture, constrain changes, re-scan, preserve original artifacts and record a review decision. Public URL fetching, semantic discovery and Lighthouse comparison remain staged Should items. The complete Must estimate is 76 person-hours, so PA2 delivers a narrow experiment and design rather than claiming a complete MVP within one week. Full scope and estimates are in \path{docs/pa2/A_SRS.md} and \path{docs/pa2/G_Plan.md}.
+\subsection{Research Questions}
+RQ1: Can contextual analysis add useful semantic findings and help developers repair issues more accurately and quickly? RQ2: Can a verified hybrid pipeline reduce review effort and cost while limiting unsupported suggestions and regressions? These product-level questions remain open.
+\section{Related Work}
+AccessGuru investigates LLM-assisted detection and correction in HTML \cite{accessguru}; TeVal investigates semantic validation \cite{teval}; ACCESS explores prompted DOM correction \cite{access}. These works motivate a hybrid workflow but do not demonstrate outcomes for this project. The earlier ten-source comparison remains the research basis. For PA2, we focus on the verifiable patch boundary, not a new literature benchmark.
+\section{Requirements}
+The complete SRS contains 15 FRs and 5 NFRs, with actor, type, priority, acceptance criterion and test identifier for every requirement. \path{docs/pa2/A_SRS.md} covers all user goals; \path{docs/pa2/Test_Catalog.md} distinguishes specified tests from executed PoC cases. Table~\ref{tab:req} extracts the main acceptance commitments. This organization follows the requirements-information focus of the public overview of ISO/IEC/IEEE 29148 \cite{iso29148}; it is not a formal conformance claim.
+
+\begin{table}[!ht]\caption{Main requirements and acceptance criteria}\label{tab:req}\centering\footnotesize\renewcommand{\arraystretch}{1.18}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{|p{1.05cm}|p{0.85cm}|p{4.75cm}|p{0.65cm}|}\hline
+\textbf{ID} & \textbf{Priority} & \textbf{Pass or fail acceptance} & \textbf{Test}\\\hline
+FR-01 & Must & Accept HTML up to 1 MiB; reject oversize input. & T01\\\hline
+FR-03 & Must & Reject invalid patch schema, executable attributes and missing targets. & T03\\\hline
+FR-04 & Must & Re-scan and reject any newly introduced scanned violation. & T04\\\hline
+FR-05 & Must & Preserve original bytes and export candidate and report. & T05\\\hline
+FR-06 & Must & Never infer semantic approval from a clean scan. & T06\\\hline
+FR-11 & Must & Record reviewer decision and rationale. & T11\\\hline
+NFR-01 & Must & Block outbound requests in upload mode. & T16\\\hline
+NFR-04 & Must & Complete the main flow by keyboard with visible focus. & T19\\\hline
+NFR-05 & Must & Record digest, versions, viewport, rules and adapter mode. & T20\\\hline
+\end{tabular}\end{table}
+
+\subsection{Backlog and MVP}
+Every requirement has one card in the actual local task board, \path{board.html}, with a requirement ID, priority, hours, test and proposed owner. It can be opened directly or served with \path{src/TaskBoard.cjs}. The ordered backlog contains 76 Must hours, 45 Should hours and 6 Could hours, totaling 127. Source records are \path{backlog.json} and \path{docs/pa2/B_Backlog.md}. No full requirement is marked complete solely because its PoC subset passed.
+\subsection{Traceability}
+All twenty rows are in \path{docs/pa2/H_Traceability.md}; there are no unexplained empty cells. For example, FR-03 maps to BL-03, PatchCoordinator and T03; FR-04 to BL-04, PatchCoordinator and T04; FR-06 to BL-06, PatchCoordinator and T06; NFR-01 to BL-16, BrowserWorker and T16. T03--T06 have executed PoC subcases; broader end-to-end acceptance remains planned. NFR-01 has a planned network-isolation acceptance test, not a claimed complete security assessment.
+\section{Architecture and Design}
+The architecture description is \path{docs/pa2/D_Architecture.md}. The context, container, component, UML sequence and data-model views are stored in \path{docs/pa2/diagrams/}, with editable sources and readable exports. The views address stakeholder boundaries, execution responsibilities, candidate acceptance and provenance. This relates to the public architecture-description overview of ISO/IEC/IEEE 42010 \cite{iso42010}; no full-standard certification is claimed.
+\subsection{Components and Data}
+UserInterface and ApiService are planned. BrowserWorker is the isolated browser execution boundary. The executable PatchCoordinator uses RuleScanner to run axe-core in Chrome; ModelAdapter supplies captured proposals for this experiment. AuditStore currently consists of evidence JSON written by the demo, while persistent lifecycle operations remain planned. External LLMService and Lighthouse are future integrations. Figures~\ref{fig:container} and \ref{fig:sequence} show the intended system and core scenario; all non-PoC elements are explicitly labeled proposed.
+Job links to Artifact, ScanRun and PatchProposal. Findings belong to ScanRun, and ReviewDecision belongs to PatchProposal. Separate rule status and semantic decisions prevent a structural scan being recorded as proof of meaning.
+\begin{figure*}[!t]\centering\includegraphics[width=\textwidth]{diagrams/container.png}\caption{C4 container view. Dashed elements are proposed; the blue browser boundary contains the executable verifier.}\label{fig:container}\end{figure*}
+\begin{figure*}[!t]\centering\includegraphics[width=0.96\textwidth]{diagrams/sequence.png}\caption{UML sequence for the intended complete scenario. The captured-patch PoC implements only the indicated internal verification steps.}\label{fig:sequence}\end{figure*}
+\subsection{Architecture Decisions}
+Three records each compare two feasible options and link to requirement IDs. The complete records are \path{docs/pa2/ADR-01.md}, \path{ADR-02.md} and \path{ADR-03.md} in that directory. Table~\ref{tab:adr} summarizes the decisions and their costs.
+
+\begin{table}[!ht]\caption{Architecture decision summary}\label{tab:adr}\centering\footnotesize\renewcommand{\arraystretch}{1.18}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{|p{0.55cm}|p{4.6cm}|p{2.15cm}|}\hline
+\textbf{ADR} & \textbf{Selected option and rationale} & \textbf{Cost or limitation}\\\hline
+01 & Schema-limited patches and independent re-scan, serving FR-03/04/06/15. & Narrow edit set; semantic review still required.\\\hline
+02 & Upload-first isolated browser work, serving FR-01/08 and NFR-01/02. & URL mode and full network controls remain future work.\\\hline
+03 & Modular service and local artifacts, serving FR-05/11/12/13 and NFR-03/05. & Limited concurrency; retention and multi-user controls need implementation.\\\hline
+\end{tabular}\end{table}
+
+\subsection{Proof of Concept}
+The technical question is whether constrained changes can remove a seeded violation, reject a new violation and retain semantic uncertainty. The code is \path{src/PatchCoordinator.cjs}, \path{src/ModelAdapter.cjs} and \path{src/demo.cjs}; tests are \path{tests/poc.test.cjs}. axe-core 4.10.3 \cite{axe} executes four rules in Playwright-controlled Chrome \cite{playwright}, with external page requests blocked. The supplied patch array is captured test input, not a real model response.
+Pass conditions include removal of button-name after a candidate accessible name, rejection of newly missing image alternative text, rejection of malformed or unsupported edits and missing targets, preservation of original input, and retention of manual review for unhelpful but structurally valid alternative text. Nine tests passed with zero failures on re-execution on 25 December 2026. Raw evidence is \path{docs/pa2/evidence/test-output-2026-12-25.txt} and \path{demo-result.json} in that evidence directory. The implication is to retain a separate semantic approval state; this fixture experiment cannot establish arbitrary-page repair quality.
+\section{Implementation}
+The repository includes executable CommonJS modules, a vendored licensed axe bundle, tests, a demo and an interactive local board. README instructions support the inspected Mac Chrome environment and standard Playwright browser installation elsewhere. The current implementation is a technical experiment; the React interface, full API, public URL validation, live provider integration, Lighthouse runner and retention service are not claimed implemented. These remain explicit backlog items. No external LLM key or paid model call is required to reproduce this PoC.
+\section{Testing and Security}
+The nine executed tests cover meaningful positive and negative verifier cases, not twenty completed product requirements. The schema allows only bounded attribute edits on unique ID targets and rejects executable attributes and markup-like payloads. Browser requests are blocked for fixtures; original HTML is retained. This is not evidence of a hardened production sandbox. Full DNS, redirect, subresource, privacy, interaction-preservation and multi-user tests remain specified in the SRS and test catalog.
+\section{Evaluation and Results}
+The observed result is a passing verifier experiment: 9/9 tests and a demo in which a seeded button-name violation disappears while semanticApproval remains false. A different test introduces image-alt and is rejected. These results support the proposed acceptance boundary. No live LLM, public-site benchmark, Lighthouse comparison, developer study, review-time reduction or cost saving has been measured. Earlier provisional performance percentages are not used as achieved results or evidence in PA2.
+\section{Project Management}
+Full estimates, capacity, dates, risks and checkpoint status are in \path{docs/pa2/G_Plan.md} and \path{docs/pa2/C_Risks.md}. Each member has a provisional planning ceiling of 13 hours per week, derived from specification 1.4, giving 39 team person-hours. This is not a claim of confirmed personal availability. The first PA2 week allocates 39 hours to A--I, the PoC and review materials; it does not promise the 76-hour Must implementation within that week.
+\subsection{Risk Exposure}
+Eight risks have distributed proposed owners, probability, lost-hour impact, trigger and response. The monetary valuation uses an explicitly internal assumption of 2,000 KZT per person-hour, not a sourced market wage or expenditure. Expected exposure equals probability times lost hours times this rate. Table~\ref{tab:risks} contains the three highest exposures and their controls. The full register states every calculation and a sensitivity caveat.
+
+\begin{table}[!ht]\caption{Highest risk exposures under the internal valuation scenario}\label{tab:risks}\centering\footnotesize\renewcommand{\arraystretch}{1.18}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{|p{0.65cm}|p{2.5cm}|p{4.15cm}|}\hline
+\textbf{Risk} & \textbf{Calculation} & \textbf{Owner and planned response}\\\hline
+R-01 & 0.6 x 12h x 2,000 = 14,400 KZT & Tagishev: Block semantic auto-approval; maintain negative fixtures; cap attempts\\\hline
+R-02 & 0.5 x 14h x 2,000 = 14,000 KZT & Omar: Defer Should/Could items; preserve upload verification core; re-estimate weekly\\\hline
+R-03 & 0.4 x 16h x 2,000 = 12,800 KZT & Zharylkassyn: Pin dependencies; vendor licensed axe; use explicit captured adapter for verifier tests; schedule integration spike\\\hline
+\end{tabular}\end{table}
+
+\subsection{Sprint Plan and Milestones}
+The eight-week scenario below is provisional because no official course timetable was supplied. Proposed MTR is 17 January 2027 and proposed final defense is 14 February 2027; both must be replaced by official dates. S2--S5 allocate 76 Must hours within 156 hours capacity. S2--S8 allocate 147 hours including a 20-hour evaluation/rehearsal allowance within 273 hours capacity. Actual work logs and effort variance are unavailable.
+
+\begin{table}[!ht]\caption{Provisional weekly sprint plan}\centering\footnotesize\renewcommand{\arraystretch}{1.18}\setlength{\tabcolsep}{3pt}
+\begin{tabular}{|p{2.5cm}|p{3.8cm}|p{1.0cm}|}\hline
+\textbf{Sprint and dates} & \textbf{Goal and items} & \textbf{Hours / cap.}\\\hline
+S1; 2026-12-21 to 2026-12-27 & PA2 design package and review; PA2 A-I, PoC and nine-slide review & 39 / 39\\\hline
+S2; 2026-12-28 to 2027-01-03 & Upload and auditable scanning; BL-01, BL-02, BL-20 & 18 / 39\\\hline
+S3; 2027-01-04 to 2027-01-10 & Patch verification and semantic status; BL-03, BL-04, BL-06 & 24 / 39\\\hline
+S4; 2027-01-11 to 2027-01-17 & MVP controls and proposed MTR; BL-05, BL-11, BL-13, BL-15 & 18 / 39\\\hline
+S5; 2027-01-18 to 2027-01-24 & Isolation and keyboard review; BL-16, BL-17, BL-19 & 16 / 39\\\hline
+S6; 2027-01-25 to 2027-01-31 & Explain and audit approved URLs; BL-07, BL-08, BL-18 & 22 / 39\\\hline
+S7; 2027-02-01 to 2027-02-07 & Context and scanner comparison; BL-09, BL-10, BL-12 & 23 / 39\\\hline
+S8; 2027-02-08 to 2027-02-14 & Diff, evaluation and proposed final defense; BL-14, evaluation/report/rehearsal reserve 20h & 26 / 39\\\hline
+\end{tabular}\end{table}
+
+The specification requires commits on seven separate days. This package does not fabricate historical daily commits or individual contributions. The local repository records the actual preparation commit; remaining regular-work evidence, personal time confirmation and team review must be supplied honestly.
+\section{Limitations and Ethical Issues}
+The supervisor check of applicable national requirements is not yet recorded. Talapiden Kulash is the named supervisor; no meeting outcome, signature or compliance conclusion is invented. \path{docs/pa2/I_Standards_AI.md} records the pending check and review questions concerning page permissions, content sent to an external model, retention and university requirements. Requirements engineering and architecture mappings rely only on public standard overviews, without invented clause references.
+The supplied five-page specification ends at Section 7.4 but refers to a declaration in Section 10. The official declaration and course slide template were not supplied. An unsigned review record and a neutral nine-slide deck accompany the package; these do not claim to replace a mandatory official form or template. Remote repository publication and LMS submission have not been performed.
+\section{Conclusion}
+PA2 defines an upload-first MVP with complete requirement-to-backlog-to-component-to-test links, justified architecture decisions and a measured narrow experiment. The verifier can distinguish structural improvement, regression and unresolved semantics in the tested fixtures. The next work is the actual service implementation, live-model integration after credential setup, broader tests and confirmation of institutional checkpoints. The product research questions remain open.
+\section*{AI Use Statement}
+OpenAI Codex assisted with drafting, code, tests, diagrams and report/slide preparation. Key instructions and verification boundaries are in \path{docs/pa2/AI_Log.md}. Captured proposals are not generated model-performance evidence. Team review, genuine contributions, signatures and supervisor decisions remain human responsibilities.
+\section*{Individual Contribution Statement}
+Proposed review responsibilities: Omar Aktoty defends ADR-03 and R-02; Zharylkassyn Aldiyar defends ADR-02 and R-03; Tagishev Aldiyar defends ADR-01 and R-01. These are suggested assignments for the seven-minute review, not claims of completed individual authorship. Timing and slide ownership are in \path{docs/pa2/J_Review.md}.
+\begin{thebibliography}{7}
+\bibitem{accessguru} N. Fathallah, D. Hern\'andez, and S. Staab, ``AccessGuru: Leveraging LLMs to detect and correct web accessibility violations in HTML code,'' in Proc. ASSETS, 2025, doi: 10.1145/3663547.3746360.
+\bibitem{teval} F. Patern\`o, M. Vinci, M. Manca, and N. Iannuzzi, ``How an LLM can improve automatic web accessibility validation?,'' in Proc. CHItaly, 2025, doi: 10.1145/3750069.3750310.
+\bibitem{access} C. Huang et al., ``ACCESS: Prompt engineering for automated web accessibility violation corrections,'' arXiv:2401.16450, 2024.
+\bibitem{iso29148} ISO, ``ISO/IEC/IEEE 29148:2018: Requirements engineering,'' public overview. [Online]. Available: \url{https://www.iso.org/standard/72089.html}
+\bibitem{iso42010} ISO, ``ISO/IEC/IEEE 42010:2022: Architecture description,'' public overview. [Online]. Available: \url{https://www.iso.org/standard/74393.html}
+\bibitem{axe} Deque Systems, ``axe-core: Accessibility testing engine.'' [Online]. Available: \url{https://www.deque.com/axe/axe-core/}
+\bibitem{playwright} Microsoft, ``Playwright assertions.'' [Online]. Available: \url{https://playwright.dev/docs/test-assertions}
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,17 @@
+✔ T03 schema rejects executable attribute (2.273666ms)
+✔ T03 schema rejects extra fields (0.083625ms)
+✔ T03 schema rejects missing patches (0.041125ms)
+✔ T03 schema rejects markup payload (0.060458ms)
+✔ T04 removes the seeded button-name violation and keeps semantic review open (1799.016417ms)
+✔ T04 rejects a newly introduced image-alt violation (465.218ms)
+✔ T03 rejects nonexistent target (369.090208ms)
+✔ T05 preserves original and exports a changed candidate (449.189458ms)
+✔ T06 a plausible but unhelpful alternative text cannot receive semantic approval (438.043ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3571.039833
